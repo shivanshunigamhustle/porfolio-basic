@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding :0;
+    box-sizing: border-box;
+}
+body,html{
+    width:100%;
+    height:100%;
+}
+.intro{
+    height: 200px ;
+    background-color:  rgb(2, 2, 36);
+    color: rgb(222, 209, 209);
+   margin: auto;
+    text-align: center;
+    justify-content: center;
+}
+.me{
+    height: 100px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.edu{
+    width: 70%;
+    height: 120px;
+    background-color: skyblue;
+    margin: auto;
+    text-align: center;
+    
+}
+.p1{
+width:50% ;
+height: 25px;
+background-color: aliceblue;
+margin: auto;
+}
+.SKILL{
+     width: 70%;
+    height: 180px;
+    background-color: yellowgreen;
+    margin: auto;
+    text-align: center;
+
+}
+.p2{
+    
+width:50% ;
+height: 20px;
+background-color: aliceblue;
+margin: auto;
+}
+.proj{
+     width: 70%;
+    height: 120px;
+    background-color: rgb(70, 51, 66);
+    margin: auto;
+    text-align: center;
+    
+
+}
+.p3{
+    width:50% ;
+height: 25px;
+background-color: aliceblue;
+margin: auto;
+}
+.CONTACT{
+      width: 70%;
+    height: 180px;
+    background-color: rgb(17, 174, 69);
+    margin: auto;
+    text-align: center;
+
+}
+.p4{
+    width:50% ;
+height: 28px;
+background-color: aliceblue;
+margin: auto;
+
+}
+footer{
+    height: 70px;
+   background-color: black;
+   color: antiquewhite;
+   display: flex;
+
+   text-align: center;
+   justify-content: center;
+   align-items: center;
+   
+}
